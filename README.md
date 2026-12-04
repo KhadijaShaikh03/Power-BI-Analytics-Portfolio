@@ -6,7 +6,7 @@
 An interactive Power BI dashboard developed during VOIS Power BI training to analyze Indian agricultural production across states, districts, crops, seasons, and years.
 
 ### Dashboard Preview
-![Agricultural Dashboard](Agricultural-Dashboard-Preview.webp)
+![Agricultural Dashboard](Agricultural-Dashboard-Preview.png)
 
 ### Tools & Technologies
 - Microsoft Power BI
