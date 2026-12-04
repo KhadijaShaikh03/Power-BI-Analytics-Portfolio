@@ -52,3 +52,17 @@ An interactive Power BI dashboard developed during VOIS Power BI training to ana
 
 ### Data Limitations
 The reported figures reflect the dataset used in the dashboard. Production and area units, source coverage, and cross-crop comparability require further verification.
+
+
+---
+
+## Additional Projects
+
+### Netflix Content Analytics Dashboard
+
+A Power BI dashboard exploring content distribution,
+ratings, genres, geographical coverage, and historical trends.
+
+![Netflix Dashboard](./Netflix-Dashboard-Preview.png)
+
+[Download Power BI Project](./Netflix-Content-Analytics.pbix)
